@@ -24,6 +24,8 @@ AUTHOR_NAME = "Ayush Maurya"
 ROLL_NO = "2500320100374"
 REPO_URL = "https://github.com/Aayu8542/HCL-Project.git"
 REPO_SHORT = "github.com/Aayu8542/HCL-Project.git"
+LIVE_URL = "https://analysis-liard.vercel.app/"
+LIVE_SHORT = "analysis-liard.vercel.app"
 
 
 def img_data_uri(path: Path) -> str:
@@ -481,6 +483,7 @@ def build_html() -> str:
   </div>
   <div class="author-line">
     Prepared by <strong>{html.escape(AUTHOR_NAME)}</strong> &bull; Roll No. <strong>{html.escape(ROLL_NO)}</strong> &bull;
+    Live Site: <a href="{html.escape(LIVE_URL)}">{html.escape(LIVE_SHORT)}</a> &bull;
     GitHub: <a href="{html.escape(REPO_URL)}">{html.escape(REPO_SHORT)}</a>
   </div>
 
@@ -909,15 +912,17 @@ python src/dashboard_server.py --port 8050   # Open http://127.0.0.1:8050/</pre>
     </tbody>
   </table>
 
-  <h3>9.3 Conclusion &amp; Project GitHub Repository</h3>
+  <h3>9.3 Conclusion, Live Website &amp; Project GitHub Repository</h3>
   <p>
     <strong>Website Traffic &amp; User Behaviour Analysis</strong> delivers an end-to-end, reproducible analytics workflow across Python, Oracle SQL, and Power BI—converting <code>20.69M</code> raw e-commerce events and <code>2,000</code> traffic records into verified summaries, <code>9</code> visualizations, <code>11</code> Star Schema CSVs, and a local interactive dashboard while maintaining strict data integrity.
   </p>
 
   <div class="github-box">
-    <div class="github-eyebrow">GitHub Link (Click to Open)</div>
-    <div><a class="github-url" href="{html.escape(REPO_URL)}">{html.escape(REPO_URL)}</a></div>
-    <a class="github-btn" href="{html.escape(REPO_URL)}">Open on GitHub</a>
+    <div class="github-eyebrow">Live Deployed Website &amp; GitHub Repository</div>
+    <div><strong>Live Website:</strong> <a class="github-url" href="{html.escape(LIVE_URL)}">{html.escape(LIVE_URL)}</a></div>
+    <div><strong>GitHub Repo:</strong> <a class="github-url" href="{html.escape(REPO_URL)}">{html.escape(REPO_URL)}</a></div>
+    <a class="github-btn" href="{html.escape(LIVE_URL)}">Open Live Website</a>
+    <a class="github-btn" href="{html.escape(REPO_URL)}" style="margin-left:8px;background:#0F766E;">Open on GitHub</a>
   </div>
 
   <div class="doc-footer">

@@ -2,6 +2,10 @@
 
 A B.Tech data analytics project built with **Python**, **Oracle SQL**, and **Power BI** to analyze website traffic engagement and multi-month e-commerce clickstream behaviour using two strictly separate analytical tracks.
 
+- **Author:** Ayush Maurya (Roll No. `2500320100374`)
+- **Live Deployed Website:** https://analysis-liard.vercel.app/
+- **GitHub Repository:** https://github.com/Aayu8542/HCL-Project.git
+
 ---
 
 ## Project Folder Structure

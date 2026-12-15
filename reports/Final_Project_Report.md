@@ -5,10 +5,13 @@
 ## 1. Title Page
 
 - **Project Title:** Website Traffic and User Behaviour Analysis  
+- **Author:** Ayush Maurya  
+- **Roll Number:** `2500320100374`  
 - **Program:** Bachelor of Technology (B.Tech) — Capstone / Academic Data Analytics Project  
 - **Primary Technologies:** Python (3.11.9), Oracle SQL, Microsoft Power BI  
 - **Date:** December 2026  
-- **Repository Root:** `E:\Website-Behaviour-Analysi`  
+- **Live Website:** https://analysis-liard.vercel.app/  
+- **GitHub Repository:** https://github.com/Aayu8542/HCL-Project.git  
 
 ---
 
